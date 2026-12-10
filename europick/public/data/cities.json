@@ -1,0 +1,1074 @@
+{
+  "version": 2,
+  "retrievedAt": "2026-11-12T16:28:29.584636+00:00",
+  "countries": [
+    {
+      "code": "FI001C",
+      "name": "Helsinki",
+      "countryCode": "FI",
+      "cities": [
+        "Finland"
+      ],
+      "lat": 60.17,
+      "lon": 24.94,
+      "geography": "Helsinki/Helsingfors",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 7.02
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "FI003C",
+      "name": "Turku",
+      "countryCode": "FI",
+      "cities": [
+        "Finland"
+      ],
+      "lat": 60.45,
+      "lon": 22.27,
+      "geography": "Turku/Åbo",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 12.07,
+        "climate": 6.93
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "FI002C",
+      "name": "Tampere",
+      "countryCode": "FI",
+      "cities": [
+        "Finland"
+      ],
+      "lat": 61.5,
+      "lon": 23.77,
+      "geography": "Tampere/Tammerfors",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 12.13,
+        "climate": 5.99
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "BE001C",
+      "name": "Brussels",
+      "countryCode": "BE",
+      "cities": [
+        "Belgium"
+      ],
+      "lat": 50.85,
+      "lon": 4.35,
+      "geography": "Bruxelles/Brussel (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 11.72,
+        "climate": 11.86
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "BE002C",
+      "name": "Antwerp",
+      "countryCode": "BE",
+      "cities": [
+        "Belgium"
+      ],
+      "lat": 51.22,
+      "lon": 4.4,
+      "geography": "Antwerpen (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 7.36,
+        "climate": 11.88
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "BE003C",
+      "name": "Ghent",
+      "countryCode": "BE",
+      "cities": [
+        "Belgium"
+      ],
+      "lat": 51.05,
+      "lon": 3.72,
+      "geography": "Gent",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 5.36,
+        "climate": 11.89
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "DE001C",
+      "name": "Berlin",
+      "countryCode": "DE",
+      "cities": [
+        "Germany"
+      ],
+      "lat": 52.52,
+      "lon": 13.41,
+      "geography": "Berlin",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 6.5,
+        "climate": 11.02
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "DE002C",
+      "name": "Hamburg",
+      "countryCode": "DE",
+      "cities": [
+        "Germany"
+      ],
+      "lat": 53.55,
+      "lon": 10.0,
+      "geography": "Hamburg",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 5.0,
+        "climate": 10.66
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "DE003C",
+      "name": "Munich",
+      "countryCode": "DE",
+      "cities": [
+        "Germany"
+      ],
+      "lat": 48.14,
+      "lon": 11.58,
+      "geography": "München",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 3.71,
+        "climate": 10.29
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "EE001C",
+      "name": "Tallinn",
+      "countryCode": "EE",
+      "cities": [
+        "Estonia"
+      ],
+      "lat": 59.44,
+      "lon": 24.75,
+      "geography": "Tallinn",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 6.83,
+        "climate": 7.6
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "EE002C",
+      "name": "Tartu",
+      "countryCode": "EE",
+      "cities": [
+        "Estonia"
+      ],
+      "lat": 58.38,
+      "lon": 26.73,
+      "geography": "Tartu",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 4.63,
+        "climate": 7.42
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "EE003C",
+      "name": "Narva",
+      "countryCode": "EE",
+      "cities": [
+        "Estonia"
+      ],
+      "lat": 59.38,
+      "lon": 28.19,
+      "geography": "Narva",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 10.61,
+        "climate": 6.91
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "ES006C",
+      "name": "Málaga",
+      "countryCode": "ES",
+      "cities": [
+        "Spain"
+      ],
+      "lat": 36.72,
+      "lon": -4.42,
+      "geography": "Málaga",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 16.27,
+        "climate": 19.95
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "ES002C",
+      "name": "Barcelona",
+      "countryCode": "ES",
+      "cities": [
+        "Spain"
+      ],
+      "lat": 41.39,
+      "lon": 2.17,
+      "geography": "Barcelona (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 9.0,
+        "climate": 17.47
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "ES004C",
+      "name": "Seville",
+      "countryCode": "ES",
+      "cities": [
+        "Spain"
+      ],
+      "lat": 37.39,
+      "lon": -5.98,
+      "geography": "Sevilla",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 14.99,
+        "climate": 19.54
+      },
+      "flags": {
+        "jobs": "e"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "FR001C",
+      "name": "Paris",
+      "countryCode": "FR",
+      "cities": [
+        "France"
+      ],
+      "lat": 48.86,
+      "lon": 2.35,
+      "geography": "Paris (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 11.34,
+        "climate": 12.83
+      },
+      "flags": {
+        "jobs": "d"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "FR004C",
+      "name": "Marseille",
+      "countryCode": "FR",
+      "cities": [
+        "France"
+      ],
+      "lat": 43.3,
+      "lon": 5.37,
+      "geography": "Marseille (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 12.98,
+        "climate": 16.73
+      },
+      "flags": {
+        "jobs": "d"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "FR008C",
+      "name": "Nice",
+      "countryCode": "FR",
+      "cities": [
+        "France"
+      ],
+      "lat": 43.7,
+      "lon": 7.27,
+      "geography": "Nice (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 11.88,
+        "climate": 17.62
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "FR002C",
+      "name": "Lyon",
+      "countryCode": "FR",
+      "cities": [
+        "France"
+      ],
+      "lat": 45.76,
+      "lon": 4.84,
+      "geography": "Lyon (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 11.86,
+        "climate": 14.26
+      },
+      "flags": {
+        "jobs": "d"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "IT002C",
+      "name": "Milan",
+      "countryCode": "IT",
+      "cities": [
+        "Italy"
+      ],
+      "lat": 45.46,
+      "lon": 9.19,
+      "geography": "Milano (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 5.6,
+        "climate": 14.99
+      },
+      "flags": {
+        "jobs": "b"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "IT007C",
+      "name": "Florence",
+      "countryCode": "IT",
+      "cities": [
+        "Italy"
+      ],
+      "lat": 43.77,
+      "lon": 11.25,
+      "geography": "Firenze",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 5.79,
+        "climate": 16.08
+      },
+      "flags": {
+        "jobs": "b"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "IT001C",
+      "name": "Rome",
+      "countryCode": "IT",
+      "cities": [
+        "Italy"
+      ],
+      "lat": 41.9,
+      "lon": 12.5,
+      "geography": "Roma",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 8.38,
+        "climate": 17.37
+      },
+      "flags": {
+        "jobs": "b"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "LV001C",
+      "name": "Riga",
+      "countryCode": "LV",
+      "cities": [
+        "Latvia"
+      ],
+      "lat": 56.95,
+      "lon": 24.11,
+      "geography": "Rīga",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 6.51,
+        "climate": 8.57
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "LV002C",
+      "name": "Liepāja",
+      "countryCode": "LV",
+      "cities": [
+        "Latvia"
+      ],
+      "lat": 56.5,
+      "lon": 21.01,
+      "geography": "Liepāja",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 9.12
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "HU001C",
+      "name": "Budapest",
+      "countryCode": "HU",
+      "cities": [
+        "Hungary"
+      ],
+      "lat": 47.5,
+      "lon": 19.04,
+      "geography": "Budapest (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 12.42
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "MT001C",
+      "name": "Valletta",
+      "countryCode": "MT",
+      "cities": [
+        "Malta"
+      ],
+      "lat": 35.9,
+      "lon": 14.51,
+      "geography": "Greater Valletta",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 3.07,
+        "climate": 20.13
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "NL001C",
+      "name": "Amsterdam",
+      "countryCode": "NL",
+      "cities": [
+        "Netherlands"
+      ],
+      "lat": 52.37,
+      "lon": 4.9,
+      "geography": "Amsterdam (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 4.6,
+        "climate": 11.31
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "NL003C",
+      "name": "Almelo",
+      "countryCode": "NL",
+      "cities": [
+        "Netherlands"
+      ],
+      "lat": 52.36,
+      "lon": 6.66,
+      "geography": "Almelo",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 6.03,
+        "climate": 11.39
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "PL001C",
+      "name": "Warsaw",
+      "countryCode": "PL",
+      "cities": [
+        "Poland"
+      ],
+      "lat": 52.23,
+      "lon": 21.01,
+      "geography": "Warszawa",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 10.08
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "PL005C",
+      "name": "Poznań",
+      "countryCode": "PL",
+      "cities": [
+        "Poland"
+      ],
+      "lat": 52.41,
+      "lon": 16.93,
+      "geography": "Poznań",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 10.46
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "PL003C",
+      "name": "Kraków",
+      "countryCode": "PL",
+      "cities": [
+        "Poland"
+      ],
+      "lat": 50.06,
+      "lon": 19.94,
+      "geography": "Kraków",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 10.61
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "PT001C",
+      "name": "Lisbon",
+      "countryCode": "PT",
+      "cities": [
+        "Portugal"
+      ],
+      "lat": 38.72,
+      "lon": -9.14,
+      "geography": "Lisboa (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 16.68
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "SI002C",
+      "name": "Maribor",
+      "countryCode": "SI",
+      "cities": [
+        "Slovenia"
+      ],
+      "lat": 46.55,
+      "lon": 15.65,
+      "geography": "Maribor",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 8.46,
+        "climate": 12.23
+      },
+      "flags": {
+        "jobs": "d"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "SI001C",
+      "name": "Ljubljana",
+      "countryCode": "SI",
+      "cities": [
+        "Slovenia"
+      ],
+      "lat": 46.06,
+      "lon": 14.51,
+      "geography": "Ljubljana",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": 6.15,
+        "climate": 12.74
+      },
+      "flags": {
+        "jobs": "d"
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "CH002C",
+      "name": "Zurich",
+      "countryCode": "CH",
+      "cities": [
+        "Switzerland"
+      ],
+      "lat": 47.38,
+      "lon": 8.54,
+      "geography": "Zurich (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 11.58
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "CH003C",
+      "name": "Geneva",
+      "countryCode": "CH",
+      "cities": [
+        "Switzerland"
+      ],
+      "lat": 46.2,
+      "lon": 6.14,
+      "geography": "Geneva (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 13.05
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "CH007C",
+      "name": "Winterthur",
+      "countryCode": "CH",
+      "cities": [
+        "Switzerland"
+      ],
+      "lat": 47.5,
+      "lon": 8.72,
+      "geography": "Winterthur",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 11.33
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    },
+    {
+      "code": "NO001C",
+      "name": "Oslo",
+      "countryCode": "NO",
+      "cities": [
+        "Norway"
+      ],
+      "lat": 59.91,
+      "lon": 10.75,
+      "geography": "Oslo (greater city)",
+      "values": {
+        "prices": null,
+        "housing": null,
+        "jobs": null,
+        "climate": 7.99
+      },
+      "flags": {
+        "jobs": ""
+      },
+      "flagLabels": {
+        "e": "estimated",
+        "be": "break in time series, estimated",
+        "b": "break in time series",
+        "d": "definition differs (see metadata)",
+        "u": "low reliability"
+      }
+    }
+  ],
+  "criteria": {
+    "prices": {
+      "label": "Affordability",
+      "stat": "Consumer price level",
+      "unit": "EU = 100",
+      "year": "2024",
+      "source": "Eurostat",
+      "dataset": "prc_ppp_ind_1",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table",
+      "description": "Household final consumption expenditure price level (E011). Lower is preferred. Relative prices, not monthly living expenses."
+    },
+    "jobs": {
+      "label": "Employment",
+      "stat": "City unemployment rate",
+      "unit": "%",
+      "year": "2023",
+      "source": "Eurostat · Urban Audit",
+      "dataset": "urb_clma / EC1020I",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/urb_clma/default/table",
+      "description": "City or greater-city unemployment rate, as defined by Eurostat. A common 2023 reference year is used for all cities. Missing observations are not replaced by national statistics; local definitions can differ."
+    },
+    "housing": {
+      "label": "Housing comfort",
+      "stat": "Housing cost overburden",
+      "unit": "%",
+      "year": "2024",
+      "source": "Eurostat",
+      "dataset": "ilc_lvho07a",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table",
+      "description": "Share of population in households spending more than 40% of disposable income on housing. Total population, total poverty status. Lower is preferred. Not rent."
+    },
+    "climate": {
+      "label": "Climate fit",
+      "stat": "Mean annual temperature",
+      "unit": "°C",
+      "year": "2020–2024",
+      "source": "Open-Meteo / ERA5",
+      "dataset": "ERA5 daily mean",
+      "url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "description": "Mean of 1,827 daily ERA5 temperatures for this city location (2020–2024). A historical local average, not a 30-year climate normal or country average."
+    }
+  }
+}
