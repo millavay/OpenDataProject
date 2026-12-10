@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"type": "npm", "script": "dev", "label": "Europick: start website", "problemMatcher": []},
+    {"type": "npm", "script": "test", "label": "Europick: run tests", "problemMatcher": []},
+    {"type": "npm", "script": "build", "label": "Europick: build website", "group": "build", "problemMatcher": ["$tsc"]}
+  ]
+}
