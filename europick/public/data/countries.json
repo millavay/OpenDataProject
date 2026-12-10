@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "retrievedAt": "2026-11-12T15:34:56.357634+00:00",
+  "countries": [
+    {
+      "code": "FI",
+      "name": "Finland",
+      "cities": [
+        "Helsinki",
+        "Turku",
+        "Tampere"
+      ],
+      "lat": 60.25,
+      "lon": 25.0,
+      "values": {
+        "prices": 122.2,
+        "jobs": 8.4,
+        "housing": 5.4,
+        "climate": 7.02
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "cities": [
+        "Brussels",
+        "Antwerp",
+        "Ghent"
+      ],
+      "lat": 50.75,
+      "lon": 4.25,
+      "values": {
+        "prices": 116.7,
+        "jobs": 5.7,
+        "housing": 6.7,
+        "climate": 11.86
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "cities": [
+        "Berlin",
+        "Hamburg",
+        "Munich"
+      ],
+      "lat": 52.5,
+      "lon": 13.5,
+      "values": {
+        "prices": 108.8,
+        "jobs": 3.5,
+        "housing": 12.0,
+        "climate": 11.02
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "cities": [
+        "Tallinn",
+        "Tartu",
+        "Narva"
+      ],
+      "lat": 59.5,
+      "lon": 24.75,
+      "values": {
+        "prices": 100.2,
+        "jobs": 7.6,
+        "housing": 8.6,
+        "climate": 7.6
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "cities": [
+        "Madrid",
+        "Málaga",
+        "Barcelona",
+        "Seville"
+      ],
+      "lat": 40.5,
+      "lon": -3.75,
+      "values": {
+        "prices": 91.3,
+        "jobs": 11.4,
+        "housing": 7.8,
+        "climate": 15.44
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "d",
+        "housing": ""
+      }
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "cities": [
+        "Paris",
+        "Marseille",
+        "Nice",
+        "Lyon"
+      ],
+      "lat": 48.75,
+      "lon": 2.25,
+      "values": {
+        "prices": 111.2,
+        "jobs": 7.4,
+        "housing": 7.0,
+        "climate": 12.83
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "d",
+        "housing": ""
+      }
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "cities": [
+        "Rome",
+        "Milan",
+        "Florence",
+        "Venice"
+      ],
+      "lat": 42.0,
+      "lon": 12.5,
+      "values": {
+        "prices": 97.0,
+        "jobs": 6.5,
+        "housing": 5.1,
+        "climate": 17.37
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "cities": [
+        "Riga",
+        "Liepāja"
+      ],
+      "lat": 57.0,
+      "lon": 24.0,
+      "values": {
+        "prices": 82.7,
+        "jobs": 6.9,
+        "housing": 6.7,
+        "climate": 8.57
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "cities": [
+        "Budapest"
+      ],
+      "lat": 47.5,
+      "lon": 19.0,
+      "values": {
+        "prices": 74.3,
+        "jobs": 4.5,
+        "housing": 9.0,
+        "climate": 12.42
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "cities": [
+        "Valletta"
+      ],
+      "lat": 36.0,
+      "lon": 14.5,
+      "values": {
+        "prices": 90.6,
+        "jobs": 3.2,
+        "housing": 5.9,
+        "climate": 20.13
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "cities": [
+        "Amsterdam",
+        "Almelo"
+      ],
+      "lat": 52.25,
+      "lon": 5.0,
+      "values": {
+        "prices": 115.1,
+        "jobs": 3.7,
+        "housing": 6.9,
+        "climate": 11.31
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "cities": [
+        "Warsaw",
+        "Poznań",
+        "Kraków"
+      ],
+      "lat": 52.25,
+      "lon": 21.0,
+      "values": {
+        "prices": 72.3,
+        "jobs": 2.9,
+        "housing": 5.2,
+        "climate": 10.08
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "cities": [
+        "Lisbon"
+      ],
+      "lat": 38.75,
+      "lon": -9.25,
+      "values": {
+        "prices": 86.7,
+        "jobs": 6.5,
+        "housing": 6.9,
+        "climate": 16.68
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "cities": [
+        "Ljubljana",
+        "Maribor"
+      ],
+      "lat": 46.0,
+      "lon": 14.5,
+      "values": {
+        "prices": 89.5,
+        "jobs": 3.7,
+        "housing": 3.8,
+        "climate": 12.74
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "cities": [
+        "Bern",
+        "Zurich",
+        "Geneva",
+        "Winterthur"
+      ],
+      "lat": 47.0,
+      "lon": 7.5,
+      "values": {
+        "prices": 173.0,
+        "jobs": 4.4,
+        "housing": 15.3,
+        "climate": 11.32
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "cities": [
+        "Oslo"
+      ],
+      "lat": 60.0,
+      "lon": 10.75,
+      "values": {
+        "prices": 127.2,
+        "jobs": 4.0,
+        "housing": 15.4,
+        "climate": 7.99
+      },
+      "flags": {
+        "prices": "",
+        "jobs": "",
+        "housing": ""
+      }
+    }
+  ],
+  "criteria": {
+    "prices": {
+      "label": "Affordability",
+      "stat": "Consumer price level",
+      "unit": "EU = 100",
+      "year": "2024",
+      "source": "Eurostat",
+      "dataset": "prc_ppp_ind_1",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table",
+      "description": "Household final consumption expenditure price level (E011). Lower is preferred. Relative prices, not monthly living expenses."
+    },
+    "jobs": {
+      "label": "Employment",
+      "stat": "Unemployment rate",
+      "unit": "%",
+      "year": "2024",
+      "source": "Eurostat",
+      "dataset": "une_rt_a",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table",
+      "description": "Total labour force, ages 15–74. Lower is preferred. Not a personal job-finding probability."
+    },
+    "housing": {
+      "label": "Housing comfort",
+      "stat": "Housing cost overburden",
+      "unit": "%",
+      "year": "2024",
+      "source": "Eurostat",
+      "dataset": "ilc_lvho07a",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table",
+      "description": "Share of population in households spending more than 40% of disposable income on housing. Total population, total poverty status. Lower is preferred. Not rent."
+    },
+    "climate": {
+      "label": "Climate fit",
+      "stat": "Mean annual temperature",
+      "unit": "°C",
+      "year": "2020–2024",
+      "source": "Open-Meteo / ERA5",
+      "dataset": "ERA5 daily mean",
+      "url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "description": "Mean of 1,827 daily temperatures at the first named city, using ERA5. A five-year historical average, not a 30-year climate normal or national average."
+    }
+  }
+}

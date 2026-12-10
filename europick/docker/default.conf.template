@@ -1,0 +1,46 @@
+# The image's startup script substitutes ${PORT} before Nginx starts.
+server {
+    listen ${PORT};
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+    server_tokens off;
+
+    # Match the existing static-host headers; _headers itself is not read by Nginx.
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    # Revalidate files so a new deployment does not leave stale data in the browser.
+    add_header Cache-Control "no-cache" always;
+
+    gzip on;
+    gzip_types application/json application/javascript text/css image/svg+xml;
+    gzip_vary on;
+
+    # Docker and Render use this small endpoint to check the running server.
+    location = /healthz {
+        access_log off;
+        default_type text/plain;
+        return 200 "ok\n";
+    }
+
+    # Missing data or assets must be a real 404, never an HTML page in disguise.
+    location /data/ {
+        try_files $uri =404;
+    }
+    location /assets/ {
+        try_files $uri =404;
+    }
+    location = /_headers {
+        return 404;
+    }
+    location ~ /\. {
+        return 404;
+    }
+
+    # Let the browser application handle page navigation.
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

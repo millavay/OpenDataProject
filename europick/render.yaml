@@ -1,0 +1,15 @@
+# Put the contents of the europick folder at the group repository's root.
+# Render > New > Blueprint can then read this file from that repository.
+services:
+  - type: web
+    name: europick
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: PORT
+        value: "10000"

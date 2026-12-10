@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tar.gz
+.openai/local/
+# Local environment values never belong in the group repository.
+.env
+.env.*
+!.env.example
+*.log

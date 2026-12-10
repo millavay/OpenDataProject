@@ -1,0 +1,17 @@
+# Send only build inputs to Docker. Raw research data remains in the repository,
+# but visitors only need the processed files in public/data.
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!tsconfig.json
+!.prettierrc.json
+!index.html
+!src/
+!src/**
+!tests/
+!tests/**
+!public/
+!public/**
+!docker/
+!docker/**
